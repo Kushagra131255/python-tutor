@@ -13,8 +13,8 @@ A growing collection of individual C++ solutions, with difficulty, approach, and
 - These are independently written learning solutions. Problem statements are summarized, not copied.
 
 ## Progress
-- [x] 0001–0146 — solutions committed (146/600; 24.33%)
-- [ ] 0147–0600 — not yet added (454 remaining)
+- [x] 0001–0147 — solutions committed (147/600; 24.50%)
+- [ ] 0148–0600 — not yet added (453 remaining)
 
 ## Compile locally
 Most files can be compiled after adding a small test harness that calls the method, because LeetCode supplies the driver code. Linked-list solutions rely on LeetCode's provided `ListNode` definition.
