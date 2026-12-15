@@ -3,7 +3,7 @@
 // Approach: Fix each point as an anchor. Count other points by their reduced,
 // sign-normalized (dy, dx) direction using an exact integer pair as the map key.
 // The largest bucket plus the anchor is the maximum number of collinear points.
-// Time: O(n^2 log C), where C is the coordinate difference bound (gcd reduction).
+// Time: O(n^2 (log n + log C)); map operations cost O(log n) and gcd costs O(log C).
 // Space: O(n) for the slope-frequency map.
 #include <bits/stdc++.h>
 using namespace std;
