@@ -7,6 +7,7 @@
  * Space Complexity: O(1).
  */
 #include <string>
+#include <algorithm>
 #include <cstdlib>
 using namespace std;
 
