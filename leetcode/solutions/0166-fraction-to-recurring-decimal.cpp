@@ -7,6 +7,7 @@
  * Space Complexity: O(number of generated digits) for the remainder map.
  */
 #include <string>
+#include <cstdlib>
 #include <unordered_map>
 using namespace std;
 
