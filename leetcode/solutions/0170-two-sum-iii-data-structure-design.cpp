@@ -2,8 +2,8 @@
 // Difficulty: Medium
 // Approach: Store frequencies; find() checks whether the complement exists,
 // requiring two copies when the queried value equals its own complement.
-// Time: O(1) average for add and find; O(n) worst-case hash behavior.
-// Space: O(n) for stored distinct values.
+// Time: add() O(1) average; find() O(u) average, where u is distinct values.
+// Space: O(u) for stored distinct values.
 #include <unordered_map>
 using namespace std;
 
