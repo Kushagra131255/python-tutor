@@ -1,22 +1,24 @@
-# LeetCode Solutions in C++
+# LeetCode Solutions
 
-A growing collection of individual C++ solutions, with difficulty, approach, and time/space complexity.
+A growing collection of individual solutions, with difficulty, approach, and time/space complexity.
 
 ## Layout
 - `solutions/0001-two-sum.cpp` — one standalone solution per problem
-- Filenames use the LeetCode problem number and a short slug.
+- Filenames use the zero-padded LeetCode problem number and a short slug.
+- Algorithmic problems use C++17 (`.cpp`); database-only problems use their native SQL format (`.sql`).
 
 ## Conventions
-- C++17-compatible solutions using the standard library.
-- Each file includes a short problem summary, approach, and time/space complexity.
-- LeetCode's expected `class Solution` interface is retained where applicable; submit each file separately on LeetCode.
+- C++ solutions use the standard library and retain LeetCode's expected `class Solution` or design-class interface where applicable.
+- SQL solutions use the database dialect expected by the corresponding LeetCode database problem (MySQL for #175–178).
+- Each file includes the problem number, title, difficulty, concise approach, and time/space complexity (or a note where SQL runtime/space is engine-dependent).
+- Submit each file separately on LeetCode; linked-list and tree solutions rely on LeetCode's provided node definitions.
 - These are independently written learning solutions. Problem statements are summarized, not copied.
 
 ## Progress
-- [x] 0001–0169 — solutions committed (169/600; 28.17%)
-- [ ] 0170–0600 — not yet added (431 remaining)
+- [x] 0001–0179 — solutions committed (179/600; 29.83%)
+- [ ] 0180–0600 — not yet added (421 remaining)
 
 ## Compile locally
-Most files can be compiled after adding a small test harness that calls the method, because LeetCode supplies the driver code. Linked-list solutions rely on LeetCode's provided `ListNode` definition.
+Most C++ files can be compiled after adding a small test harness that calls the method, because LeetCode supplies the driver code. Linked-list and tree solutions rely on LeetCode's provided node definitions. SQL files should be run against the matching LeetCode database schema.
 
 Progress indicates files committed, not that every solution has been run against all edge cases. Add and run tests as the collection grows.
