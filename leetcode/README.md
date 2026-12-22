@@ -9,14 +9,14 @@ A growing collection of individual solutions, with difficulty, approach, and tim
 
 ## Conventions
 - C++ solutions use the standard library and retain LeetCode's expected `class Solution` or design-class interface where applicable.
-- SQL solutions use the database dialect expected by the corresponding LeetCode database problem (MySQL for #175–178).
+- SQL solutions use the database dialect expected by the corresponding LeetCode database problem (MySQL for #175–185).
 - Each file includes the problem number, title, difficulty, concise approach, and time/space complexity (or a note where SQL runtime/space is engine-dependent).
 - Submit each file separately on LeetCode; linked-list and tree solutions rely on LeetCode's provided node definitions.
 - These are independently written learning solutions. Problem statements are summarized, not copied.
 
 ## Progress
-- [x] 0001–0180 — solutions committed (180/600; 30.00%)
-- [ ] 0181–0600 — not yet added (420 remaining)
+- [x] 0001–0190 — solutions committed (190/600; 31.67%)
+- [ ] 0191–0600 — not yet added (410 remaining)
 
 ## Compile locally
 Most C++ files can be compiled after adding a small test harness that calls the method, because LeetCode supplies the driver code. Linked-list and tree solutions rely on LeetCode's provided node definitions. SQL files should be run against the matching LeetCode database schema.
