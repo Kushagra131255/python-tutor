@@ -5,7 +5,7 @@ A growing collection of individual solutions, with difficulty, approach, and tim
 ## Layout
 - `solutions/0001-two-sum.cpp` — one standalone solution per problem
 - Filenames use the zero-padded LeetCode problem number and a short slug.
-- Algorithmic problems use C++17 (`.cpp`); database-only problems use their native SQL format (`.sql`); shell problems use Bash (`.sh`.
+- Algorithmic problems use C++17 (`.cpp`); database-only problems use their native SQL format (`.sql`); shell problems use Bash (`.sh`).
 
 ## Conventions
 - C++ solutions use the standard library and retain LeetCode's expected `class Solution` or design-class interface where applicable.
@@ -16,8 +16,8 @@ A growing collection of individual solutions, with difficulty, approach, and tim
 - These are independently written learning solutions. Problem statements are summarized, not copied.
 
 ## Progress
-- [x] 0001–0202 — solutions committed (202/600; 33.67%)
-- [ ] 0203–0600 — not yet added (398 remaining)
+- [x] 0001–0203 — solutions committed (203/600; 33.83%)
+- [ ] 0204–0600 — not yet added (397 remaining)
 
 ## Compile locally
 Most C++ files can be compiled after adding a small test harness that calls the method, because LeetCode supplies the driver code. Linked-list and tree solutions rely on LeetCode's provided node definitions. SQL and shell files should be run in the matching LeetCode environment.
