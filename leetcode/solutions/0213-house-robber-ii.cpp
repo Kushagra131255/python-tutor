@@ -1,7 +1,7 @@
-// Problem 199: House Robber II
+// Problem 213: House Robber II
 // Difficulty: Medium
-// Approach: Since the houses form a circle, solve two linear ranges:
-// exclude the first house or exclude the last house.
+// Approach: Because the first and last houses are adjacent, solve two
+// linear cases: rob from [0, n-2] or from [1, n-1].
 // Time: O(n). Space: O(1) auxiliary.
 
 #include <algorithm>

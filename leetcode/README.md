@@ -16,8 +16,8 @@ A growing collection of individual solutions, with difficulty, approach, and tim
 - These are independently written learning solutions. Problem statements are summarized, not copied.
 
 ## Progress
-- [x] 0001–0203 — solutions committed (203/600; 33.83%)
-- [ ] 0204–0600 — not yet added (397 remaining)
+- [x] 0001–0213 — solutions committed (213/600; 35.50%)
+- [ ] 0214–0600 — not yet added (387 remaining)
 
 ## Compile locally
 Most C++ files can be compiled after adding a small test harness that calls the method, because LeetCode supplies the driver code. Linked-list and tree solutions rely on LeetCode's provided node definitions. SQL and shell files should be run in the matching LeetCode environment.
