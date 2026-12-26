@@ -5,6 +5,7 @@
 // Time: O(n log k), where n is nums.size().
 // Space: O(k) for the min-heap.
 
+#include <functional>
 #include <queue>
 #include <vector>
 using namespace std;
