@@ -16,8 +16,11 @@ A growing collection of individual solutions, with difficulty, approach, and tim
 - These are independently written learning solutions. Problem statements are summarized, not copied.
 
 ## Progress
-- [x] 0001–0214 — solutions committed (214/600; 35.67%)
-- [ ] 0215–0600 — not yet added (386 remaining)
+- [x] 0001–0214 — existing solutions (214/600 before this run)
+- [x] 0215 — Kth Largest Element in an Array (new solution committed in this update)
+- [ ] 0215–0600 — missing (385 remaining)
+
+Progress counts each numbered `.cpp`, `.sql`, or `.sh` solution file once. The completed and missing ranges above are based on files present in `leetcode/solutions/`.
 
 ## Compile locally
 Most C++ files can be compiled after adding a small test harness that calls the method, because LeetCode supplies the driver code. Linked-list and tree solutions rely on LeetCode's provided node definitions. SQL and shell files should be run in the matching LeetCode environment.
