@@ -16,8 +16,8 @@ A growing collection of individual solutions, with difficulty, approach, and tim
 - These are independently written learning solutions. Problem statements are summarized, not copied.
 
 ## Progress
-- [x] 0001–0229 — solutions committed (229/600; 38.17%)
-- [ ] 0230–0600 — not yet added (371 remaining)
+- [x] 0001–0230 — solutions committed (230/600; 38.33%)
+- [ ] 0231–0600 — not yet added (370 remaining)
 
 Progress counts each numbered `.cpp`, `.sql`, or `.sh` solution file once. The completed and missing ranges above are based on files present in `leetcode/solutions/`.
 
