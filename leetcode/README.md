@@ -5,7 +5,7 @@ A growing collection of individual solutions, with difficulty, approach, and tim
 ## Layout
 - `solutions/0001-two-sum.cpp` — one standalone solution per problem
 - Filenames use the zero-padded LeetCode problem number and a short slug.
-- Algorithmic problems use C++17 (`.cpp`); database-only problems use their native SQL format (`.sql`); shell problems use Bash (`.sh`).
+- Algorithmic problems use C++17 (`.cpp`); database-only problems use their native SQL format (`.sql`); shell problems use Bash (`.sh`.
 
 ## Conventions
 - C++ solutions use the standard library and retain LeetCode's expected `class Solution` or design-class interface where applicable.
@@ -16,8 +16,8 @@ A growing collection of individual solutions, with difficulty, approach, and tim
 - These are independently written learning solutions. Problem statements are summarized, not copied.
 
 ## Progress
-- [x] 0001–0231 — solutions committed (231/600; 38.50%)
-- [ ] 0232–0600 — not yet added (369 remaining)
+- [x] 0001–0236 — solutions committed (236/600; 39.33%)
+- [ ] 0237–0600 — not yet added (364 remaining)
 
 Progress counts each numbered `.cpp`, `.sql`, or `.sh` solution file once. The completed and missing ranges above are based on files present in `leetcode/solutions/`.
 
